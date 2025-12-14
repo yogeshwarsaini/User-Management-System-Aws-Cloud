@@ -369,9 +369,9 @@ This project demonstrates:
 ## 📞 **Contact**
 
 **Project By:** Your Name  
-**GitHub:** [@yourusername](https://github.com/yourusername)  
-**LinkedIn:** [Your LinkedIn Profile]  
-**Email:** your.email@example.com
+**GitHub:** [Yogeshwar Saini](https://github.com/yogismash)  
+**LinkedIn:** [https://www.linkedin.com/in/yogeshwarsaini/]  
+**Email:** yogismash123@gmail.com
 
 ---
 
